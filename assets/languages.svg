@@ -4,8 +4,8 @@
 <text x="34" y="46" font-size="13" font-weight="700" letter-spacing="4" fill="#6e6a86">LANGUAGES</text>
 <text x="34" y="68" font-size="12" fill="#8b8798">by bytes written across 48 original repositories</text>
 <circle cx="126" cy="156" r="52" fill="none" stroke="#a78bfa" stroke-width="22" stroke-dasharray="259.58 67.14" transform="rotate(-90.00 126 156)"/>
-<circle cx="126" cy="156" r="52" fill="none" stroke="#8b5cf6" stroke-width="22" stroke-dasharray="40.40 286.32" transform="rotate(196.02 126 156)"/>
-<circle cx="126" cy="156" r="52" fill="none" stroke="#7c3aed" stroke-width="22" stroke-dasharray="13.41 313.32" transform="rotate(240.54 126 156)"/>
+<circle cx="126" cy="156" r="52" fill="none" stroke="#8b5cf6" stroke-width="22" stroke-dasharray="40.40 286.33" transform="rotate(196.02 126 156)"/>
+<circle cx="126" cy="156" r="52" fill="none" stroke="#7c3aed" stroke-width="22" stroke-dasharray="13.41 313.32" transform="rotate(240.53 126 156)"/>
 <circle cx="126" cy="156" r="52" fill="none" stroke="#6d28d9" stroke-width="22" stroke-dasharray="4.38 322.34" transform="rotate(255.31 126 156)"/>
 <circle cx="126" cy="156" r="52" fill="none" stroke="#5b21b6" stroke-width="22" stroke-dasharray="2.89 323.84" transform="rotate(260.14 126 156)"/>
 <circle cx="126" cy="156" r="52" fill="none" stroke="#4c1d95" stroke-width="22" stroke-dasharray="2.00 324.72" transform="rotate(263.32 126 156)"/>
@@ -14,7 +14,7 @@
 <text x="126" y="172" font-size="11" fill="#8b8798" text-anchor="middle">Python</text>
 <rect x="228" y="106" width="11" height="11" rx="2" fill="#a78bfa"/>
 <text x="248" y="116" font-size="13" fill="#ece8ff">Python</text>
-<text x="453" y="116" font-size="13" fill="#8b8798" text-anchor="end">79.5%</text>
+<text x="453" y="116" font-size="13" fill="#8b8798" text-anchor="end">79.4%</text>
 <rect x="228" y="127" width="11" height="11" rx="2" fill="#8b5cf6"/>
 <text x="248" y="137" font-size="13" fill="#ece8ff">TypeScript</text>
 <text x="453" y="137" font-size="13" fill="#8b8798" text-anchor="end">12.4%</text>
